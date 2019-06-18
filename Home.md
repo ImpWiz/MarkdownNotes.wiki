@@ -18,6 +18,10 @@ Will produce the following
 <HR WIDTH="80%">
 <p>
 
+```code
+<HR WIDTH="80%">
+```
+
 ### EXPLORE
 
 [1](https://www.htmlgoodies.com/tutorials/getting_started/article.php/3479441/So-You-Want-An-HR-Line-Huh.htm) <br> 
